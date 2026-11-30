@@ -4,23 +4,13 @@
 
 ![Swift 6.4](https://img.shields.io/badge/Swift-6.4-F05138?logo=swift&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20·%20Linux%20·%20Windows%20·%20WASI%20-1E90FF)
-![Framework release](https://img.shields.io/badge/framework-0.25.0%20beta-DAA520)
+![Framework release](https://img.shields.io/badge/framework-0.26.0%20beta-DAA520)
 
-TUI toolkits make you choose between a low-level draw loop and a widget
-set with its own novel state story.  
-SwiftTUI takes the declarative model SwiftUI has proven — that interface is a function of
-state — and aims it at terminal cells. You declare views; the framework owns
-layout, focus, redraw, and the terminal itself.
+SwiftTUI applies SwiftUI's declarative programming model and APIs to the terminal.
+You declare views; the framework handles reactivity, layout, and the terminal details on macOS, Linux, and Windows.
 
-Under the hood, every frame is lowered through a strict, inspectable pipeline
-(`resolve → measure → place → semantics → draw → raster → commit`), with no
-global solver, virtual DOM, or `curses`. Layout is deterministic and every
-frame is snapshot-testable.
-
-**Terminal first, not terminal only.** When you need it, the same authored
-`App` (same view tree, same `@State`, same `@FocusState`, etc.) compiles for
-the browser as a static WASI bundle, for native macOS and iOS windows, and for Android.  
-Hosts display and run the app natively — not through an emulated TTY. No `xterm.js`, no `libghostty`, etc.
+The framework is `Foundation` free and ships hosts to display 'terminal apps' on web and in macOS, iOS, and Android apps.
+These hosts display and run the app natively — not through an emulated TTY. No `xterm.js`, no `libghostty`, etc.
 
 ## Project index
 
@@ -29,17 +19,17 @@ Hosts display and run the app natively — not through an emulated TTY. No `xter
 | **Primary repo**: build a terminal app | [`SwiftTUI/swift-tui`](https://github.com/SwiftTUI/swift-tui) |
 | **Run the web demo, read the intro** | <https://swifttui.sh> |
 | **Quick-start**: the Counter App demo | [`SwiftTUI/swift-tui-counter-demo`](https://github.com/SwiftTUI/swift-tui-counter-demo) |
-| &nbsp; | &nbsp; |
 | **Read the documentation** | <https://swifttui.sh/docs/documentation/> |
+| &nbsp; | &nbsp; |
 | **Add feedback and ambient effects** | [`SwiftTUI/swift-tui-effects`](https://github.com/SwiftTUI/swift-tui-effects) |
 | **Animate views as they appear and disappear** | [`SwiftTUI/swift-tui-transitions`](https://github.com/SwiftTUI/swift-tui-transitions) |
-| **Embed terminal programs** | [`SwiftTUI/swift-tui-terminal-view`](https://github.com/SwiftTUI/swift-tui-terminal-view) |
 | **Add charts & dashboards** | [`SwiftTUI/swift-tui-charts`](https://github.com/SwiftTUI/swift-tui-charts) |
+| **Embed terminal programs** | [`SwiftTUI/swift-tui-terminal-view`](https://github.com/SwiftTUI/swift-tui-terminal-view) |
 | &nbsp; | &nbsp; |
-| **Examples**: demo apps across all host platforms | [`SwiftTUI/swift-tui-examples`](https://github.com/SwiftTUI/swift-tui-examples) |
 | **Embed in a website** | [`SwiftTUI/swift-tui-web`](https://github.com/SwiftTUI/swift-tui-web) |
 | **Embed in SwiftUI** (macOS · iOS) | [`SwiftTUI/swift-tui-swiftui`](https://github.com/SwiftTUI/swift-tui-swiftui) |
 | **Embed in Android** | [`SwiftTUI/swift-tui-android`](https://github.com/SwiftTUI/swift-tui-android) |
+| **Examples**: demo apps across all host platforms | [`SwiftTUI/swift-tui-examples`](https://github.com/SwiftTUI/swift-tui-examples) |
 
 ## Why SwiftTUI
 
@@ -70,9 +60,5 @@ Hosts display and run the app natively — not through an emulated TTY. No `xter
 
 ## Build with us
 
-Explore [what you can build](https://swifttui.sh/capabilities/) and the
-[task-oriented guides](https://swifttui.sh/guides/), including adapting a shared
-interface to keyboard and touch input.
-
 Development happens on GitHub and [Discord](https://discord.gg/8j35kYDFxn).
-Come ask questions, show what you are building, or talk through a contribution.
+Come ask questions, show what you are building, give feedback, or talk through a contribution.
