@@ -31,12 +31,15 @@ Hosts display and run the app natively — not through an emulated TTY. No `xter
 | **Quick-start**: the Counter App demo | [`SwiftTUI/swift-tui-counter-demo`](https://github.com/SwiftTUI/swift-tui-counter-demo) |
 | &nbsp; | &nbsp; |
 | **Read the documentation** | <https://swifttui.sh/docs/documentation/> |
+| **Add feedback and ambient effects** | [`SwiftTUI/swift-tui-effects`](https://github.com/SwiftTUI/swift-tui-effects) |
+| **Animate views as they appear and disappear** | [`SwiftTUI/swift-tui-transitions`](https://github.com/SwiftTUI/swift-tui-transitions) |
+| **Embed terminal programs** | [`SwiftTUI/swift-tui-terminal-view`](https://github.com/SwiftTUI/swift-tui-terminal-view) |
+| **Add charts & dashboards** | [`SwiftTUI/swift-tui-charts`](https://github.com/SwiftTUI/swift-tui-charts) |
+| &nbsp; | &nbsp; |
 | **Examples**: demo apps across all host platforms | [`SwiftTUI/swift-tui-examples`](https://github.com/SwiftTUI/swift-tui-examples) |
 | **Embed in a website** | [`SwiftTUI/swift-tui-web`](https://github.com/SwiftTUI/swift-tui-web) |
 | **Embed in SwiftUI** (macOS · iOS) | [`SwiftTUI/swift-tui-swiftui`](https://github.com/SwiftTUI/swift-tui-swiftui) |
 | **Embed in Android** | [`SwiftTUI/swift-tui-android`](https://github.com/SwiftTUI/swift-tui-android) |
-| **Add charts & dashboards** | [`SwiftTUI/swift-tui-charts`](https://github.com/SwiftTUI/swift-tui-charts) |
-| **Embed terminal programs** | [`SwiftTUI/swift-tui-terminal-view`](https://github.com/SwiftTUI/swift-tui-terminal-view) |
 
 ## Why SwiftTUI
 
