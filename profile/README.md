@@ -4,7 +4,7 @@
 
 ![Swift 6.4](https://img.shields.io/badge/Swift-6.4-F05138?logo=swift&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20·%20Linux%20·%20Windows%20·%20WASI%20-1E90FF)
-![Framework release](https://img.shields.io/badge/framework-0.26.0%20beta-DAA520)
+![Framework release](https://img.shields.io/badge/framework-1.0.0--alpha.1-DAA520)
 
 SwiftTUI applies SwiftUI's declarative programming model and APIs to the terminal.
 You declare views; the framework handles reactivity, layout, and the terminal details on macOS, Linux, and Windows.
@@ -16,6 +16,7 @@ The framework is `Foundation` free. The same views run in a browser with Canvas 
 | What | Where |
 | --- | --- |
 | **Primary repo**: build a terminal app | [`SwiftTUI/swift-tui`](https://github.com/SwiftTUI/swift-tui) |
+| **Build a library without the launcher** | [`SwiftTUI/swift-tui-core`](https://github.com/SwiftTUI/swift-tui-core) |
 | **Run the web demo, read the intro** | <https://swifttui.sh> |
 | **Quick-start**: the Counter App demo | [`SwiftTUI/swift-tui-counter-demo`](https://github.com/SwiftTUI/swift-tui-counter-demo) |
 | **Read the documentation** | <https://swifttui.sh/docs/documentation/> |
